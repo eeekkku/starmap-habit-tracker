@@ -84,7 +84,6 @@ a {
 }
 
 /* NAVIGATION */
-
 .star-navbar {
   min-height: 66px;
   padding: 0;
@@ -157,7 +156,6 @@ a {
 }
 
 /* BUTTONS */
-
 .btn {
   border-radius: 7px;
   font-size: 12px;
@@ -200,7 +198,6 @@ a {
 }
 
 /* MAIN LAYOUT */
-
 .app-shell main {
   max-width: 1600px;
   min-height: calc(100vh - 140px);
@@ -223,7 +220,6 @@ a {
 }
 
 /* PANELS AND STATISTICS */
-
 .stat-card,
 .panel-card {
   position: relative;
@@ -285,7 +281,6 @@ a {
 }
 
 /* DASHBOARD HABITS */
-
 .habit-list {
   display: grid;
   gap: 0;
@@ -362,7 +357,6 @@ a {
 }
 
 /* HABITS PAGE */
-
 .star-input {
   min-height: 41px;
   padding: 9px 12px;
@@ -475,7 +469,6 @@ a {
 }
 
 /* STARMAP */
-
 .star-map-panel {
   overflow: hidden;
 }
@@ -600,7 +593,6 @@ a {
 }
 
 /* SHOP */
-
 .coin-pill {
   padding: 8px 13px;
   color: var(--accent-light);
@@ -739,7 +731,6 @@ a {
 }
 
 /* STATISTICS */
-
 .achievement-item {
   display: flex;
   align-items: center;
@@ -798,7 +789,6 @@ a {
 }
 
 /* MODAL */
-
 .star-modal {
   color: var(--text);
   background: #101b2a;
@@ -822,7 +812,6 @@ a {
 }
 
 /* TOASTS AND CONFETTI */
-
 .toast {
   color: var(--text);
   background: #142235;
@@ -868,7 +857,6 @@ a {
 }
 
 /* OPENING SCREEN */
-
 .intro-body {
   overflow: hidden;
 }
@@ -1147,7 +1135,6 @@ a {
 }
 
 /* FOOTER */
-
 .site-footer {
   display: flex;
   justify-content: space-between;
@@ -1165,7 +1152,6 @@ a {
 }
 
 /* RESPONSIVE */
-
 @media (max-width: 991px) {
   .navbar-nav {
     gap: 0;
@@ -1274,10 +1260,7 @@ a {
 }
 
 
-/* =========================================
-   STARMAP — COSMIC ATMOSPHERE
-   Append this at the bottom of style.css
-========================================= */
+/* STARMAP - COSMIC ATMOSPHERE */
 
 :root {
   --bg: #050817;
@@ -1298,7 +1281,6 @@ a {
 }
 
 /* THE NIGHT SKY */
-
 body {
   background: #050817;
   color: var(--text);
@@ -1361,7 +1343,6 @@ body::after {
 }
 
 /* NAVIGATION */
-
 .star-navbar {
   background: rgba(5, 8, 23, .78) !important;
   border-bottom: 1px solid rgba(169, 164, 231, .17);
@@ -1378,7 +1359,6 @@ body::after {
 }
 
 /* MAIN PANELS */
-
 .stat-card,
 .panel-card {
   background:
@@ -1425,7 +1405,6 @@ body::after {
 }
 
 /* HABIT CARDS */
-
 .habit-card,
 .shop-item {
   background:
@@ -1456,7 +1435,6 @@ body::after {
 }
 
 /* BUTTONS */
-
 .btn-gold {
   color: #171321;
   background: linear-gradient(110deg, #ead5a4, #d5b9e9);
@@ -1481,7 +1459,6 @@ body::after {
 }
 
 /* INPUTS */
-
 .star-input {
   background: rgba(7, 12, 30, .72);
   border-color: rgba(159, 164, 229, .23);
@@ -1494,7 +1471,6 @@ body::after {
 }
 
 /* PROGRESS */
-
 .star-progress {
   background: rgba(126, 126, 176, .2);
 }
@@ -1505,7 +1481,6 @@ body::after {
 }
 
 /* CONSTELLATION MAP */
-
 .constellation-map {
   background:
     radial-gradient(ellipse at 50% 48%,
@@ -1543,7 +1518,6 @@ body::after {
 }
 
 /* NEXT STAR */
-
 .next-star-art {
   color: #f5e1ae;
   text-shadow:
@@ -1553,7 +1527,6 @@ body::after {
 }
 
 /* SHOP ART */
-
 .shop-art {
   background:
     radial-gradient(circle,
@@ -1564,7 +1537,6 @@ body::after {
 }
 
 /* EQUIPMENT AND INVENTORY */
-
 .equip-slot {
   background: rgba(14, 19, 45, .62);
   border-color: rgba(159, 164, 229, .18);
@@ -1577,7 +1549,6 @@ body::after {
 }
 
 /* ACHIEVEMENTS */
-
 .achievement-icon {
   color: #e4d0ff;
   background: rgba(141, 113, 209, .13);
@@ -1585,7 +1556,6 @@ body::after {
 }
 
 /* OPENING SCREEN */
-
 .intro-screen {
   background:
     radial-gradient(ellipse at 73% 48%,
@@ -1654,7 +1624,6 @@ body::after {
 }
 
 /* MODAL AND TOAST */
-
 .star-modal {
   background: linear-gradient(145deg, #1b2045, #0c142b);
   border-color: rgba(169, 164, 231, .25);
@@ -1666,7 +1635,6 @@ body::after {
 }
 
 /* RESPONSIVE */
-
 @media (max-width: 767px) {
   body::before {
     background-size: 200% 200%;
@@ -1674,11 +1642,220 @@ body::after {
 }
 
 /* REDUCED MOTION */
-
 @media (prefers-reduced-motion: reduce) {
   body::before,
   body::after,
   .intro-stars {
     animation: none !important;
+  }
+}
+
+
+/* HABIT TIMER */
+
+.habit-timer-box {
+  padding: 1rem;
+  margin-top: .5rem;
+  border: 1px solid rgba(169, 149, 237, .23);
+  border-radius: 13px;
+  background: linear-gradient(
+    135deg,
+    rgba(106, 85, 166, .13),
+    rgba(18, 25, 54, .55)
+  );
+}
+
+.habit-timer-display {
+  color: #e8d8ff;
+  font-size: 1.8rem;
+  font-weight: 600;
+  letter-spacing: .08em;
+  font-variant-numeric: tabular-nums;
+  text-shadow: 0 0 16px rgba(169, 149, 237, .3);
+}
+
+.timer-status {
+  color: #c6b4ed;
+  font-size: .7rem;
+  text-transform: uppercase;
+  letter-spacing: .08em;
+}
+
+.timer-toggle,
+.timer-finish {
+  font-size: .75rem !important;
+  padding: .5rem .65rem !important;
+}
+
+.timer-finish:disabled {
+  opacity: .4;
+  cursor: not-allowed;
+}
+
+/* STATISTICS GRAPH */
+
+.activity-chart-wrap {
+  position: relative;
+  width: 100%;
+  height: 340px;
+}
+
+.chart-summary {
+  padding: 1rem 1.2rem;
+  border-left: 2px solid #b9a0ed;
+  background: linear-gradient(
+    90deg,
+    rgba(146, 117, 211, .12),
+    transparent
+  );
+  border-radius: 0 10px 10px 0;
+}
+
+.chart-summary h2 {
+  margin: .25rem 0;
+  font-size: 2rem;
+  font-variant-numeric: tabular-nums;
+  color: #eee5ff;
+}
+
+#chartPeriod,
+#chartMetric {
+  width: auto;
+  min-width: 125px;
+}
+
+#chartDate {
+  width: auto;
+  min-width: 145px;
+}
+
+@media (max-width: 767px) {
+  .activity-chart-wrap {
+    height: 260px;
+  }
+
+  #chartPeriod,
+  #chartMetric,
+  #chartDate {
+    width: 100%;
+  }
+}
+
+
+/* STARMAP COSMETIC EFFECTS */
+
+/* Effects canvas */
+#cosmeticEffectsCanvas {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+
+
+/* COSMETIC BACKGROUND THEMES */
+
+/* Default cosmic background */
+body::before {
+  transition: background 0.8s ease;
+}
+
+body::after {
+  transition: opacity 0.8s ease, filter 0.8s ease;
+}
+
+/* NEBULA SKY — rich violet cosmic clouds */
+body.cosmetic-nebula-sky::before {
+  background:
+    radial-gradient(ellipse at 20% 25%,
+      rgba(151, 65, 220, .55), transparent 38%),
+    radial-gradient(ellipse at 75% 20%,
+      rgba(91, 63, 207, .48), transparent 36%),
+    radial-gradient(ellipse at 65% 75%,
+      rgba(185, 55, 177, .38), transparent 40%),
+    radial-gradient(ellipse at 25% 85%,
+      rgba(76, 65, 190, .42), transparent 38%),
+    radial-gradient(ellipse at 50% 45%,
+      rgba(80, 47, 145, .38), transparent 58%),
+    #08051b;
+
+  background-size: 150% 150%;
+}
+
+body.cosmetic-nebula-sky::after {
+  opacity: 1;
+  filter: drop-shadow(0 0 3px rgba(190, 150, 255, .8));
+}
+
+/* BLUE SUPERNOVA — bright blue stellar atmosphere */
+body.cosmetic-blue-supernova::before {
+  background:
+    radial-gradient(ellipse at 20% 25%,
+      rgba(32, 123, 255, .62), transparent 38%),
+    radial-gradient(ellipse at 78% 18%,
+      rgba(65, 180, 255, .48), transparent 35%),
+    radial-gradient(ellipse at 65% 78%,
+      rgba(38, 83, 220, .48), transparent 40%),
+    radial-gradient(ellipse at 12% 82%,
+      rgba(28, 150, 205, .38), transparent 36%),
+    radial-gradient(ellipse at 50% 45%,
+      rgba(42, 88, 180, .4), transparent 58%),
+    #030b20;
+
+  background-size: 150% 150%;
+}
+
+body.cosmetic-blue-supernova::after {
+  opacity: 1;
+  filter: drop-shadow(0 0 4px rgba(105, 180, 255, .95));
+}
+
+
+/* Moon Aura */
+.cosmetic-moon-aura .cosmetic-revealed-star {
+  filter:
+    drop-shadow(0 0 5px rgba(210, 225, 255, 0.95))
+    drop-shadow(0 0 12px rgba(180, 205, 255, 0.8));
+  animation: moonStarGlow 2.8s ease-in-out infinite alternate;
+}
+
+/* Solar Crown */
+.cosmetic-solar-crown .cosmetic-revealed-star {
+  filter:
+    drop-shadow(0 0 5px rgba(255, 220, 120, 1))
+    drop-shadow(0 0 13px rgba(255, 165, 55, 0.85))
+    drop-shadow(0 0 22px rgba(255, 190, 70, 0.5));
+  animation: solarStarGlow 2s ease-in-out infinite alternate;
+}
+
+@keyframes moonStarGlow {
+  from {
+    filter: drop-shadow(0 0 4px rgba(200, 220, 255, 0.65));
+  }
+  to {
+    filter:
+      drop-shadow(0 0 9px rgba(220, 235, 255, 1))
+      drop-shadow(0 0 16px rgba(170, 200, 255, 0.8));
+  }
+}
+
+@keyframes solarStarGlow {
+  from {
+    filter: drop-shadow(0 0 5px rgba(255, 205, 100, 0.7));
+  }
+  to {
+    filter:
+      drop-shadow(0 0 10px rgba(255, 225, 130, 1))
+      drop-shadow(0 0 20px rgba(255, 160, 60, 0.9));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cosmetic-moon-aura .cosmetic-revealed-star,
+  .cosmetic-solar-crown .cosmetic-revealed-star {
+    animation: none;
   }
 }
