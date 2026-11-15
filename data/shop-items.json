@@ -1,0 +1,56 @@
+[
+  {
+    "id": "comet-trail",
+    "name": "Comet Trail",
+    "description": "A shimmering trail follows your cursor around the map.",
+    "icon": "\u2604",
+    "price": 80,
+    "rarity": "rare",
+    "slot": "trail"
+  },
+  {
+    "id": "moon-aura",
+    "name": "Moon Aura",
+    "description": "A soft silver glow for your revealed stars.",
+    "icon": "\u263e",
+    "price": 110,
+    "rarity": "rare",
+    "slot": "aura"
+  },
+  {
+    "id": "nebula-sky",
+    "name": "Nebula Sky",
+    "description": "A violet nebula tint for your personal sky.",
+    "icon": "\ud83c\udf0c",
+    "price": 160,
+    "rarity": "epic",
+    "slot": "background"
+  },
+  {
+    "id": "solar-crown",
+    "name": "Solar Crown",
+    "description": "A radiant golden aura reserved for dedicated explorers.",
+    "icon": "\u273a",
+    "price": 240,
+    "rarity": "legendary",
+    "slot": "aura"
+  },
+  {
+    "id": "meteor-shower",
+    "name": "Meteor Shower",
+    "description": "A rare streaking-star effect for your universe.",
+    "icon": "\u2727",
+    "price": 190,
+    "rarity": "epic",
+    "slot": "trail"
+  },
+  {
+    "id": "blue-supernova",
+    "name": "Blue Supernova",
+    "description": "A bright blue starfield theme.",
+    "icon": "\u2735",
+    "price": 130,
+    "rarity": "rare",
+    "slot": "background"
+  }
+]

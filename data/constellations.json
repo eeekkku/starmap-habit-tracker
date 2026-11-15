@@ -1,0 +1,125 @@
+[
+  {
+    "id": "ursa-major",
+    "name": "Ursa Major",
+    "subtitle": "The Great Bear",
+    "description": "A familiar northern constellation containing the Big Dipper asterism.",
+    "threshold": 100,
+    "stars": [
+      [120, 105],
+      [205, 80],
+      [285, 100],
+      [365, 145],
+      [455, 165],
+      [535, 125],
+      [615, 145]
+    ],
+    "lines": [
+      [0, 1],
+      [1, 2],
+      [2, 3],
+      [3, 4],
+      [4, 5],
+      [5, 6]
+    ],
+    "labels": [
+      "Dubhe",
+      "Merak",
+      "Phecda",
+      "Megrez",
+      "Alioth",
+      "Mizar",
+      "Alkaid"
+    ]
+  },
+  {
+    "id": "orion",
+    "name": "Orion",
+    "subtitle": "The Hunter",
+    "description": "A bright constellation recognized by the three stars of Orion's Belt.",
+    "threshold": 150,
+    "stars": [
+      [160, 80],
+      [240, 125],
+      [320, 170],
+      [400, 125],
+      [480, 80],
+      [320, 245],
+      [320, 310]
+    ],
+    "lines": [
+      [0, 1],
+      [1, 2],
+      [2, 3],
+      [3, 4],
+      [2, 5],
+      [5, 6]
+    ],
+    "labels": [
+      "Betelgeuse",
+      "Bellatrix",
+      "Mintaka",
+      "Alnilam",
+      "Alnitak",
+      "Saiph",
+      "Rigel"
+    ]
+  },
+  {
+    "id": "cassiopeia",
+    "name": "Cassiopeia",
+    "subtitle": "The Queen",
+    "description": "A northern constellation known for its distinctive W-shaped pattern.",
+    "threshold": 200,
+    "stars": [
+      [145, 155],
+      [245, 90],
+      [350, 165],
+      [455, 90],
+      [565, 155]
+    ],
+    "lines": [
+      [0, 1],
+      [1, 2],
+      [2, 3],
+      [3, 4]
+    ],
+    "labels": [
+      "Schedar",
+      "Caph",
+      "Gamma Cas",
+      "Ruchbah",
+      "Segin"
+    ]
+  },
+  {
+    "id": "cygnus",
+    "name": "Cygnus",
+    "subtitle": "The Swan",
+    "description": "A cross-shaped constellation that lies along the Milky Way.",
+    "threshold": 250,
+    "stars": [
+      [350, 45],
+      [350, 125],
+      [350, 205],
+      [350, 285],
+      [235, 205],
+      [465, 205]
+    ],
+    "lines": [
+      [0, 1],
+      [1, 2],
+      [2, 3],
+      [2, 4],
+      [2, 5]
+    ],
+    "labels": [
+      "Deneb",
+      "Sadr",
+      "Albireo",
+      "Gienah",
+      "Delta Cyg",
+      "Epsilon Cyg"
+    ]
+  }
+]

@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="StarMap — build habits, earn XP, and explore your own universe.">
+  <title>StarMap — Explore Your Night Sky</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="intro-body">
+  <div id="intro" class="intro-screen">
+  <div class="intro-stars" aria-hidden="true"></div>
+
+  <div class="intro-topbar">
+    <a class="intro-brand" href="#">
+      <span class="brand-star">✳</span>
+      STARMAP
+    </a>
+    <span class="intro-edition">PERSONAL CELESTIAL ATLAS · 01</span>
+  </div>
+
+  <div class="intro-content">
+    <div class="intro-copy">
+      <p class="eyebrow">A STUDY IN CONSISTENCY</p>
+
+      <h1 class="intro-title">
+        Your universe.<br>
+        <span>Your progress.</span>
+      </h1>
+
+      <p class="intro-subtitle">
+        Build meaningful routines. Collect experience.<br>
+        Watch your own corner of the night sky unfold.
+      </p>
+
+      <button id="exploreBtn" class="btn btn-gold intro-button">
+        <span>Enter StarMap</span>
+        <span aria-hidden="true">↗</span>
+      </button>
+    </div>
+
+    <div class="intro-visual" aria-hidden="true">
+      <div class="orbit orbit-one"></div>
+      <div class="orbit orbit-two"></div>
+      <div class="orbit orbit-three"></div>
+      <div class="orbit-core"></div>
+      <div class="orbit-star star-one">✦</div>
+      <div class="orbit-star star-two">·</div>
+      <div class="orbit-star star-three">✧</div>
+      <div class="orbit-star star-four">·</div>
+      <div class="orbit-caption">EXPLORE / DISCOVER / GROW</div>
+    </div>
+  </div>
+
+  <div class="intro-bottom">
+    <span>SMALL STEPS, OVER TIME.</span>
+    <span>SCROLL NOT REQUIRED &nbsp; — &nbsp; BEGIN WHEN READY</span>
+  </div>
+
+  <div id="warpOverlay" class="warp-overlay" aria-hidden="true"></div>
+</div>
+  </div>
+
+  <div id="app" class="app-shell d-none">
+    <nav class="navbar navbar-expand-lg navbar-dark star-navbar sticky-top">
+      <div class="container-fluid px-lg-5">
+        <a class="navbar-brand fw-semibold" href="index.html"><span class="brand-star">✦</span> StarMap</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link active" href="#dashboard" data-page="dashboard">Dashboard</a></li>
+            <li class="nav-item"><a class="nav-link" href="#habits" data-page="habits">My Habits</a></li>
+            <li class="nav-item"><a class="nav-link" href="#starmap" data-page="starmap">StarMap</a></li>
+            <li class="nav-item"><a class="nav-link" href="#shop" data-page="shop">Space Shop</a></li>
+            <li class="nav-item"><a class="nav-link" href="#profile" data-page="profile">Statistics</a></li>
+          </ul>
+          <div class="nav-wallet d-flex align-items-center gap-3">
+            <span title="Experience points">✧ <strong id="navXp">0 XP</strong></span>
+            <span title="Coins">◈ <strong id="navCoins">0</strong></span>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <main class="container-fluid px-3 px-lg-5 py-4 py-lg-5">
+      <section id="dashboardPage" class="page-section">
+        <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 mb-4">
+          <div><p class="eyebrow mb-2">YOUR UNIVERSE, YOUR PACE</p><h1 class="page-title mb-1">Welcome back, Stargazer</h1><p class="muted mb-0" id="todayLabel"></p></div>
+          <button class="btn btn-outline-soft" data-go="habits">Manage habits <span aria-hidden="true">→</span></button>
+        </div>
+        <div class="row g-3 mb-4">
+          <div class="col-6 col-xl-3"><div class="stat-card"><span class="stat-icon">✧</span><p class="stat-label">Total XP</p><h2 id="dashXp">0</h2><small>Experience collected</small></div></div>
+          <div class="col-6 col-xl-3"><div class="stat-card"><span class="stat-icon">◈</span><p class="stat-label">Star Coins</p><h2 id="dashCoins">0</h2><small>Ready to spend</small></div></div>
+          <div class="col-6 col-xl-3"><div class="stat-card"><span class="stat-icon">☄</span><p class="stat-label">Current streak</p><h2><span id="dashStreak">0</span><small class="stat-unit"> days</small></h2><small>Keep your momentum</small></div></div>
+          <div class="col-6 col-xl-3"><div class="stat-card"><span class="stat-icon">★</span><p class="stat-label">Stars unlocked</p><h2 id="dashStars">0</h2><small>Across your constellations</small></div></div>
+        </div>
+        <div class="row g-4">
+          <div class="col-lg-7">
+            <div class="panel-card h-100">
+              <div class="d-flex justify-content-between align-items-center mb-3"><div><p class="eyebrow mb-1">TODAY'S MISSIONS</p><h2 class="section-title mb-0">Your habits</h2></div><button class="btn btn-sm btn-outline-soft" data-go="habits">View all</button></div>
+              <div id="dashboardHabits" class="habit-list"></div>
+              <div id="emptyDashboard" class="empty-state d-none">Your sky is quiet. Add your first habit to begin.</div>
+            </div>
+          </div>
+          <div class="col-lg-5">
+            <div class="panel-card h-100">
+              <p class="eyebrow mb-1">NEXT DISCOVERY</p><h2 class="section-title">Your next star</h2>
+              <div class="next-star-art">✦</div>
+              <div class="d-flex justify-content-between small mb-2"><span id="nextStarName">Ursa Major · Star 1</span><strong id="nextStarProgress">0 / 100 XP</strong></div>
+              <div class="progress star-progress"><div id="nextStarBar" class="progress-bar" style="width:0%"></div></div>
+              <p class="muted small mt-3 mb-0">Every completed habit brings you closer to revealing another point in the night sky.</p>
+              <button class="btn btn-gold w-100 mt-4" data-go="starmap">Explore my StarMap</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="habitsPage" class="page-section d-none">
+        <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 mb-4">
+          <div><p class="eyebrow mb-2">DAILY MISSIONS</p><h1 class="page-title mb-1">My Habits</h1><p class="muted mb-0">Build routines, collect XP, and keep your sky growing.</p></div>
+          <button class="btn btn-gold" id="addHabitBtn">＋ Add habit</button>
+        </div>
+        <div class="panel-card mb-4">
+          <div class="row g-3 align-items-end">
+            <div class="col-md-6"><label for="habitSearch" class="form-label">Search habits</label><input id="habitSearch" class="form-control star-input" type="search" placeholder="Search by habit name..."></div>
+            <div class="col-md-3"><label for="habitFilter" class="form-label">Filter</label><select id="habitFilter" class="form-select star-input"><option value="all">All habits</option><option value="active">Not completed today</option><option value="done">Completed today</option></select></div>
+            <div class="col-md-3"><label for="habitSort" class="form-label">Sort</label><select id="habitSort" class="form-select star-input"><option value="custom">My order (drag to reorder)</option><option value="name">Name A–Z</option><option value="xp">Highest XP reward</option></select></div>
+          </div>
+          <p class="small muted mt-3 mb-0"><span class="drag-handle">⠿</span> Drag cards to change your daily priority order. Your order is saved automatically.</p>
+        </div>
+        <div id="habitCards" class="row g-3"></div>
+        <div id="emptyHabits" class="empty-state d-none">No habits match your search. Try another filter or add a new habit.</div>
+      </section>
+
+      <section id="starmapPage" class="page-section d-none">
+        <div class="mb-4"><p class="eyebrow mb-2">THE SKY YOU'VE BUILT</p><h1 class="page-title mb-1">My StarMap</h1><p class="muted mb-0">Earn XP to reveal stars. Collect every star to complete a constellation.</p></div>
+        <div class="panel-card star-map-panel">
+          <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3"><div><p class="eyebrow mb-1">CELESTIAL ATLAS</p><h2 class="section-title mb-0">Constellation progress</h2></div><span class="map-legend"><i class="legend-dot unlocked"></i> Revealed <i class="legend-dot locked"></i> Hidden</span></div>
+          <div id="constellationMap" class="constellation-map"><div class="map-loading">Loading your sky...</div></div>
+          <div id="constellationDetails" class="row g-3 mt-2"></div>
+        </div>
+      </section>
+
+      <section id="shopPage" class="page-section d-none">
+        <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 mb-4">
+          <div><p class="eyebrow mb-2">CELESTIAL MARKET</p><h1 class="page-title mb-1">Space Shop</h1><p class="muted mb-0">Spend coins on rare cosmic treasures and personalize your universe.</p></div>
+          <div class="coin-pill">◈ <strong id="shopCoins">0</strong> coins</div>
+        </div>
+        <div class="row g-4">
+          <div class="col-lg-8"><div class="row g-3" id="shopItems"></div></div>
+          <div class="col-lg-4">
+            <div class="panel-card h-100">
+              <p class="eyebrow mb-1">YOUR COLLECTION</p><h2 class="section-title">Inventory</h2>
+              <p class="small muted">Drag an owned item onto an equipment slot, or use the Equip button.</p>
+              <div class="equip-slot mb-3" data-slot="trail"><span>☄</span><div><strong>Star trail</strong><small id="equippedTrail">Default trail</small></div></div>
+              <div class="equip-slot mb-3" data-slot="aura"><span>✧</span><div><strong>Star aura</strong><small id="equippedAura">Default aura</small></div></div>
+              <div class="equip-slot mb-3" data-slot="background"><span>◉</span><div><strong>Sky theme</strong><small id="equippedBackground">Default sky</small></div></div>
+              <div id="inventoryItems" class="inventory-list"></div>
+              <div id="emptyInventory" class="empty-state small">Your inventory is waiting for its first treasure.</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="profilePage" class="page-section d-none">
+        <div class="mb-4"><p class="eyebrow mb-2">YOUR JOURNEY SO FAR</p><h1 class="page-title mb-1">Statistics & Achievements</h1><p class="muted mb-0">Every small action adds up to something bigger.</p></div>
+        <div class="row g-3 mb-4">
+          <div class="col-6 col-lg-3"><div class="stat-card"><p class="stat-label">Habits completed</p><h2 id="statCompletions">0</h2></div></div>
+          <div class="col-6 col-lg-3"><div class="stat-card"><p class="stat-label">Total XP earned</p><h2 id="statXp">0</h2></div></div>
+          <div class="col-6 col-lg-3"><div class="stat-card"><p class="stat-label">Best streak</p><h2 id="statBestStreak">0</h2></div></div>
+          <div class="col-6 col-lg-3"><div class="stat-card"><p class="stat-label">Constellations</p><h2 id="statConstellations">0</h2></div></div>
+        </div>
+        <div class="row g-4">
+          <div class="col-lg-7"><div class="panel-card"><p class="eyebrow mb-1">RECENT ACTIVITY</p><h2 class="section-title">Your recent discoveries</h2><div id="activityList"></div></div></div>
+          <div class="col-lg-5"><div class="panel-card"><p class="eyebrow mb-1">MILESTONES</p><h2 class="section-title">Achievements</h2><div id="achievementList" class="achievement-list"></div></div></div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer"><span>✦ StarMap</span><span>Small steps. Brighter skies.</span><span>Made for your universe.</span></footer>
+  </div>
+
+  <div class="modal fade" id="habitModal" tabindex="-1" aria-labelledby="habitModalTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered"><div class="modal-content star-modal">
+      <div class="modal-header"><div><p class="eyebrow mb-1">CREATE YOUR MISSION</p><h2 class="modal-title fs-4" id="habitModalTitle">New habit</h2></div><button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button></div>
+      <form id="habitForm" novalidate>
+        <div class="modal-body">
+          <input type="hidden" id="habitId">
+          <div class="mb-3"><label for="habitName" class="form-label">Habit name</label><input id="habitName" class="form-control star-input" maxlength="40" required placeholder="e.g. Read 20 pages"><div class="invalid-feedback">Enter a habit name (2–40 characters).</div></div>
+          <div class="mb-3"><label for="habitCategory" class="form-label">Category</label><select id="habitCategory" class="form-select star-input" required><option value="">Choose a category</option><option>Learning</option><option>Health</option><option>Creativity</option><option>Wellbeing</option><option>Other</option></select><div class="invalid-feedback">Choose a category.</div></div>
+          <div class="mb-3"><label for="habitReward" class="form-label">XP reward</label><select id="habitReward" class="form-select star-input"><option value="10">10 XP · Easy</option><option value="20" selected>20 XP · Normal</option><option value="30">30 XP · Challenging</option><option value="50">50 XP · Big goal</option></select></div>
+          <div class="form-text muted">Coins are awarded alongside XP when a habit is completed.</div>
+          <div id="habitFormError" class="text-danger small mt-2" role="alert"></div>
+        </div>
+        <div class="modal-footer"><button type="button" class="btn btn-outline-soft" data-bs-dismiss="modal">Cancel</button><button type="submit" class="btn btn-gold">Save habit</button></div>
+      </form>
+    </div></div>
+  </div>
+
+  <div class="toast-container position-fixed bottom-0 end-0 p-3" id="toastContainer" aria-live="polite" aria-atomic="true"></div>
+  <div id="celebrationLayer" class="celebration-layer" aria-hidden="true"></div>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/habits.js"></script>
+  <script src="js/starmap.js"></script>
+  <script src="js/shop.js"></script>
+  <script src="js/profile.js"></script>
+</body>
+</html>
