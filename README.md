@@ -1,4 +1,5 @@
 # StarMap — Habit Tracker
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Visit_Website-2ea44f?style=for-the-badge&logo=github)](https://eeekkku.github.io/starmap-habit-tracker/)
 
 A space-themed frontend habit tracker that combines daily routines, focus sessions, constellation progression and cosmetic rewards.
 
