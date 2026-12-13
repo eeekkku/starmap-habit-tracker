@@ -1,0 +1,15 @@
+# OS files
+.DS_Store
+__MACOSX/
+Thumbs.db
+
+# Editor files
+.idea/
+.vscode/
+*.swp
+
+# Local dependencies and secrets
+node_modules/
+.env
+.env.*
+!.env.example
