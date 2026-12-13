@@ -68,3 +68,23 @@ StarMap was developed as a collaborative academic project. This portfolio copy p
 
 [Original project repository](https://github.com/AkmaralZhumabay/StarMap-Explore-Your-Night-Sky)
 
+
+## Screenshots
+
+### Landing Page
+![Landing Page](screenshots/home.png)
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Habit Management
+![Habits](screenshots/habits.png)
+
+### Constellation Map
+![StarMap](screenshots/starmap.png)
+
+### Reward Shop
+![Shop](screenshots/shop.png)
+
+### Statistics
+![Statistics](screenshots/statistics.png)
